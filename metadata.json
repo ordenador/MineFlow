@@ -1,0 +1,5 @@
+{
+  "name": "MineSweeper Pro",
+  "description": "A modern, responsive Minesweeper game featuring custom difficulty, flag toggling via Shift+Click or Right-Click, and a clean Tailwind UI.",
+  "requestFramePermissions": []
+}
